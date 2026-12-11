@@ -13,7 +13,7 @@
 - [ ] Predictive Modelling / Machine Learning
 - [ ] Data Cleaning / Wrangling
 - [ ] End-to-End (multiple of the above)
-- [ ] Other: ___________
+
 
 ---
 
